@@ -1,0 +1,14 @@
+<mat-sidenav-container class="h-screen">
+  <!-- Sidebar -->
+  <mat-sidenav #sidenav [mode]="isMobile() ? 'over' : 'side'" [opened]="!isMobile()" class="w-64">
+    <app-sidebar (linkClicked)="isMobile() && sidenav.close()"></app-sidebar>
+  </mat-sidenav>
+
+  <!-- Main Content -->
+  <mat-sidenav-content class="flex flex-col bg-[var(--color-bg-pearl)]">
+    <app-navbar (toggleSidebar)="sidenav.toggle()"></app-navbar>
+    <main class="flex-1 overflow-auto">
+      <router-outlet></router-outlet>
+    </main>
+  </mat-sidenav-content>
+</mat-sidenav-container>

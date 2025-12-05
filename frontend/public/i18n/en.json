@@ -1,0 +1,82 @@
+{
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Sign in to your account",
+    "email": "Email Address",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "submit": "Sign In",
+    "loading": "Signing in...",
+    "error": "Invalid email or password",
+    "noAccount": "Don't have an account?",
+    "register": "Sign up"
+  },
+  "register": {
+    "title": "Create Account",
+    "subtitle": "Join us today",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "submit": "Sign Up",
+    "loading": "Creating account...",
+    "hasAccount": "Already have an account?",
+    "login": "Sign in",
+    "passwordsDoNotMatch": "Passwords do not match"
+  },
+  "dashboard": {
+    "title": "Protal Web Dashboard",
+    "logout": "Logout",
+    "loading": "Loading apps...",
+    "noApps": "No apps assigned.",
+    "launch": "Launch App",
+    "searchPlaceholder": "Search apps..."
+  },
+  "profile": {
+    "title": "Your Profile",
+    "subtitle": "Manage your personal information",
+    "backToDashboard": "Back to Dashboard",
+    "loading": "Loading profile...",
+    "basicInfo": "Basic Information",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "bio": "Bio",
+    "bioHint": "Brief description for your profile.",
+    "skills": "Skills",
+    "skillsLabel": "Skills (comma separated)",
+    "skillsHint": "e.g. Angular, Go, PostgreSQL",
+    "save": "Save",
+    "saving": "Saving..."
+  },
+  "admin": {
+    "backToDashboard": "Back to Dashboard",
+    "users": {
+      "title": "User Management",
+      "subtitle": "Manage system users and their roles",
+      "searchPlaceholder": "Search by name or email...",
+      "search": "Search",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status",
+      "loading": "Loading users...",
+      "noUsers": "No users found.",
+      "total": "Total Users"
+    }
+  },
+  "navbar": {
+    "dashboard": "Dashboard",
+    "account": "Account",
+    "admin": "Admin Panel",
+    "profile": "My Profile",
+    "logout": "Logout"
+  },
+  "sidebar": {
+    "menu": "Menu",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "admin": "Admin Panel",
+    "users": "Users",
+    "settings": "Settings"
+  }
+}
